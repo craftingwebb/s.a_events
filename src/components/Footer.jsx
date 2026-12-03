@@ -426,7 +426,7 @@ export default function Footer({ onOpenQuoteModal, onNavigate }) {
               Sitemap
             </a>
             <a
-              href="https://s-a-events.vercel.app/"
+              href="https://umarfarooque.pages.dev/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"
