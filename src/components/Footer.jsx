@@ -425,6 +425,14 @@ export default function Footer({ onOpenQuoteModal, onNavigate }) {
             >
               Sitemap
             </a>
+            <a
+              href="https://s-a-events.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              Website created by <span className="font-extrabold text-gold-soft">Farooque</span>
+            </a>
           </div>
 
           {/* Official Direct Contact & Social Links (No Generic Homepages) */}
